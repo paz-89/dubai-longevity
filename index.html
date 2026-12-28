@@ -783,6 +783,22 @@ a[href^="tel"],a[x-apple-data-detectors]{color:inherit !important;text-decoratio
 .phase:not(:last-child)::after{content:"→";position:absolute;right:-13px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;background:var(--sand);color:#fff;display:grid;place-items:center;font-size:13px;z-index:1}
 .phase__n{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#76603f}
 .phase h3{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-weight:500;color:var(--espresso)}
+.lanes{flex:1;display:flex;flex-direction:column;gap:12px;position:relative;min-height:0}
+.lanes__h{display:grid;grid-template-columns:250px minmax(0,1.55fr) minmax(0,1fr);gap:26px;padding:0 22px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#76603f}
+.lane{flex:1;display:grid;grid-template-columns:250px minmax(0,1.55fr) minmax(0,1fr);gap:26px;align-items:center;background:var(--bg-paper);border:1px solid var(--hairline);border-radius:14px;padding:16px 22px}
+.lane h3{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;line-height:1.1;font-weight:500;color:var(--espresso)}
+.lane__k{display:none;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#76603f;margin-bottom:8px}
+.lane__a{position:relative;background:var(--sage);border-radius:12px;padding:16px 20px}
+.lane__a::after{content:"→";position:absolute;right:-21px;top:50%;transform:translateY(-50%);font-size:18px;line-height:1;color:var(--sage)}
+.lane__a ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.lane__a li{margin:0;color:#fbf9f5;font-size:14.5px;line-height:1.35;font-weight:600}
+.lane__a li+li{border-left:1px solid rgba(251,249,245,.3);padding-left:14px}
+.lane__b{border:1px dashed var(--sage);border-radius:12px;padding:16px 20px}
+.lane__b p{margin:0;font-size:14.5px;line-height:1.35;color:var(--espresso)}
+.lane--out{background:transparent;border-style:dashed}
+.lane--out .lane__a{background:#dfe8e1}.lane--out .lane__a li{color:#2c4236}.lane--out .lane__a li+li{border-left-color:rgba(74,99,85,.3)}
+@media (min-width:861px){.lane{padding:9px 22px}.lane__a,.lane__b{padding:12px 20px}.lanes{gap:10px}}
+@media (max-width:860px){.lane--out .lane__a .lane__k{color:#3d5647!important}.lanes__h{display:none}.lane{grid-template-columns:1fr;gap:12px;padding:18px}.lane__k{display:block}.lane__a .lane__k{color:#dbe7df}.lane__a::after{content:none}.lane__a ul{grid-template-columns:1fr;gap:6px}.lane__a li+li{border-left:0;padding-left:0}}
 .reg{background:var(--bg-linen);border:1px solid var(--hairline);border-radius:12px;padding:14px 18px}
 .reg p{margin:0;font-size:13.5px;line-height:1.55;color:var(--text-muted)}
 .reg--accent{background:#c7d4cb;border-color:var(--sage)}.reg--accent p{color:#1f2421}
@@ -1151,7 +1167,7 @@ body.show-notes-ui .btn--notes{display:inline-block}
         <div>
           <div class="kicker sans rv" style="--d:0">06 · Модель</div>
           <h2 class="title rv" style="--d:1">Один проект — три направления</h2>
-          <p class="sub sans rv" style="--d:2">Запускаются поэтапно, работают на общих данных и общем оборудовании</p>
+          <p class="sub sans rv" style="--d:2">Запускаются параллельно, работают на общих данных и общем оборудовании</p>
         </div>
         <span class="badge sans">06 / 30</span>
       </div>
@@ -2044,18 +2060,18 @@ body.show-notes-ui .btn--notes{display:inline-block}
       
     </section>
     <!-- 29 -->
-    <section class="slide " data-title="Поэтапный запуск и регуляторика">
+    <section class="slide " data-title="Параллельный запуск">
       <div class="head">
         <div>
           <div class="kicker sans rv" style="--d:0">29 · Запуск</div>
-          <h2 class="title rv" style="--d:1">Поэтапный запуск: от ядра к полному циклу</h2>
-          <p class="sub sans rv" style="--d:2">Следующая фаза запускается после проверки спроса на предыдущей</p>
+          <h2 class="title rv" style="--d:1">Направления можно запустить параллельно</h2>
+          <p class="sub sans rv" style="--d:2">Они работают на общих данных, и каждое развивается в своём темпе</p>
         </div>
         <span class="badge sans">29 / 30</span>
       </div>
       <div class="body sans">
-        <div class="phases"><article class="phase rv" style="--d:2"><div class="phase__n">Фаза 1</div><h3>Диагностическое ядро</h3><ul class="ticks"><li>Силовые платформы и тест прыжка</li><li>Педобарография и стабилометрия</li><li>Сенсорный корт</li><li>Пилот с 1–2 падел-клубами</li></ul></article><article class="phase rv" style="--d:3"><div class="phase__n">Фаза 2</div><h3>Стельки и биомеханика</h3><ul class="ticks"><li>3D-скан стопы + динамическое давление</li><li>Партнёрское, затем своё производство</li><li>Анализ походки с видео</li></ul></article><article class="phase rv" style="--d:4"><div class="phase__n">Фаза 3</div><h3>Клиника и longevity</h3><ul class="ticks"><li>CPET и полный паспорт здоровья</li><li>Маршруты с врачами медцентра</li><li>Программы healthspan с калибровкой</li></ul></article></div>
-        <div class="reg reg--line rv" style="--d:6"><div class="kicker">Лицензии и стандарты</div><p>Медицинская часть — по лицензии DHA, longevity-услуги — с авторизацией DLA. Единые протоколы калибровки, чтобы повторный замер сравнивался с базовым.</p></div>
+        <div class="lanes"><div class="lanes__h" aria-hidden="true"><i></i><span>Старт</span><span>Развитие</span></div><article class="lane rv" style="--d:2"><h3>Диагностика движения</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>Силовые платформы</li><li>Карта давления стопы</li><li>Спироэргометрия (CPET)</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Захват движения и топография спины</p></div></article><article class="lane rv" style="--d:3"><h3>Индивидуальные стельки</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>3D-скан стопы</li><li>Назначение врача</li><li>Изготовление у партнёра</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Собственное производство</p></div></article><article class="lane rv" style="--d:4"><h3>Программы долголетия</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>Движение</li><li>Питание</li><li>Наблюдение врача</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Повторные замеры каждые 3–6 месяцев</p></div></article><article class="lane lane--out rv" style="--d:5"><h3>Падел-клубы</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>Сенсорный корт</li><li>Скрининг за&nbsp;20&nbsp;минут</li><li>Пилот с&nbsp;1–2 клубами</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Беговые и&nbsp;гольф-клубы, фитнес-сети</p></div></article></div>
+        <div class="reg reg--line rv" style="--d:6"><div class="kicker">Лицензии</div><p>Медицинские услуги — по лицензии DHA, longevity-услуги — с авторизацией DLA.</p></div>
       </div>
       <div class="foot sans"><span>Финансовая модель — отдельным документом</span><span></span></div>
 
