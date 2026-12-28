@@ -468,7 +468,13 @@ input[type=range]{accent-color:var(--sage);width:100%}
 .c3b__s strong{font-size:16.5px;font-weight:600;color:#f3ede2}
 .c3b__s span{font-size:13px;line-height:1.3;color:#bfb4a2}
 .c3b__arr{font-style:normal;color:var(--sand);font-size:20px}
-@media all{.c3x__grid{grid-template-columns:1fr}.c3x__others{grid-template-columns:1fr;grid-template-rows:none;order:2}.c3m{order:1}.c3b{grid-template-columns:1fr}.c3b__arr{transform:rotate(90deg);text-align:center}}
+@media all{.c3x__grid{grid-template-columns:1fr}.c3x__others{display:contents}.c3x__others .c3d:first-child{order:1}.c3m{order:2}.c3x__others .c3d:not(:first-child){order:3}.c3b{grid-template-columns:1fr}.c3b__arr{transform:rotate(90deg);text-align:center}}
+.c3d h4{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
+.c3d h4 small,.c3m h3 small{flex-basis:100%;font-family:Inter,system-ui,sans-serif;font-size:12px;font-weight:500;color:var(--text-muted);letter-spacing:0;line-height:1.2}
+.c3d__n{flex:none;align-self:center;font-style:normal;font-family:Inter,system-ui,sans-serif;font-size:12px;font-weight:600;width:22px;height:22px;border-radius:50%;display:inline-grid;place-items:center;border:1px solid var(--hairline);color:var(--text-muted)}
+.c3m h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.c3m h3 small{color:#3c5a4d}
+.c3d__n--loc{width:26px;height:26px;font-size:13px;background:#2d7a62;border-color:#2d7a62;color:#fff}
 .c3n{display:flex;flex-direction:column;gap:14px;flex:1;min-height:0}
 .c3n__top{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.6fr);gap:22px;flex:1;min-height:0}
 .c3n__wheel{margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border:1px solid var(--hairline);border-radius:16px;background:var(--bg-paper);padding:10px 8px 12px;min-height:0}
@@ -1089,20 +1095,20 @@ body.m{background:#efe9df;overflow-x:hidden}
         <div>
           <div class="kicker sans rv" style="--d:0">03 · Концепция</div>
           <h2 class="title rv" style="--d:1">Longevity: от биомаркеров к функции движения</h2>
-          <p class="sub sans rv" style="--d:2">Longevity — продление периода здоровой жизни (healthspan). ВОЗ описывает его через пять составляющих внутреннего потенциала человека. Метаболическую клиники уже измеряют хорошо, двигательную — пока почти нет</p>
+          <p class="sub sans rv" style="--d:2">Longevity — продление периода здоровой жизни (healthspan). ВОЗ оценивает его через внутренний потенциал человека (intrinsic capacity): пять составляющих; проект работает с двигательной</p>
         </div>
         <span class="badge sans">03 / 30</span>
       </div>
       <div class="body sans body--fill">
         <div class="c3x">
           <div class="c3x__grid">
-            <div class="c3x__others"><article class="c3d rv" style="--d:3"><h4>Метаболическая</h4><i class="c3d__tag">уже есть в клиниках</i><p>энергия и обмен веществ: гормоны, воспаление, сон</p><div class="c3d__how"><span>Как оценивают</span>анализы крови, биологический возраст</div></article><article class="c3d rv" style="--d:4"><h4>Когнитивная</h4><p>память, внимание, скорость мышления</p><div class="c3d__how"><span>Как оценивают</span>нейропсихологические тесты</div></article><article class="c3d rv" style="--d:5"><h4>Психологическая</h4><p>настроение, стресс, мотивация</p><div class="c3d__how"><span>Как оценивают</span>опросники, консультации</div></article><article class="c3d rv" style="--d:6"><h4>Сенсорная</h4><p>зрение и слух</p><div class="c3d__how"><span>Как оценивают</span>офтальмология, аудиометрия</div></article></div>
+            <div class="c3x__others"><article class="c3d rv" style="--d:2"><h4><i class="c3d__n">1</i>Когнитивная<small>cognition</small></h4><p>память, внимание, ориентация</p><div class="c3d__how"><span>Как оценивают</span>когнитивные тесты (MMSE)</div></article><article class="c3d rv" style="--d:3"><h4><i class="c3d__n">3</i>Жизнеспособность<small>vitality</small></h4><p>энергия, обмен веществ, питание</p><div class="c3d__how"><span>Как оценивают</span>масса тела, аппетит, анализы крови, биологический возраст</div></article><article class="c3d rv" style="--d:4"><h4><i class="c3d__n">4</i>Сенсорная<small>vision, hearing</small></h4><p>зрение и слух</p><div class="c3d__how"><span>Как оценивают</span>проверка зрения и слуха</div></article><article class="c3d rv" style="--d:5"><h4><i class="c3d__n">5</i>Психологическая<small>psychological</small></h4><p>настроение, депрессивные симптомы</p><div class="c3d__how"><span>Как оценивают</span>опросники (GDS-15)</div></article></div>
             <section class="c3m rv" style="--d:2">
-              <div class="c3m__tag">Фокус платформы</div>
-              <h3>Двигательная функция</h3>
-              <p class="c3m__lead">Способность двигаться: сила, равновесие, выносливость, походка. С возрастом снижается одной из первых и напрямую связана с риском падений, но системно её почти не измеряют</p>
+              <div class="c3m__tag">Направление проекта</div>
+              <h3><i class="c3d__n c3d__n--loc">2</i>Двигательная функция<small>по ВОЗ — локомоторная способность (locomotion)</small></h3>
+              <p class="c3m__lead">Снижается одной из первых и напрямую связана с риском падений, а её можно точно измерить и тренировать</p>
               <ul><li><b>Мышечная сила и мощность</b><span>конечности и корпус; слабость повышает риск падений</span></li><li><b>Постуральный контроль</b><span>равновесие и время реакции</span></li><li><b>Кардиореспираторная выносливость</b><span>VO₂max и анаэробный порог (CPET)</span></li><li><b>Походка и опора</b><span>нагрузка на стопы, колени и позвоночник</span></li></ul>
-              <div class="c3m__how"><span>Как оценивают</span>биомеханическая лаборатория: силовые платформы, сенсорный корт, CPET, анализ походки</div>
+              <div class="c3m__how"><span>Как оценивают</span>ВОЗ: тест вставаний со стула, SPPB. В проекте: лаборатория биомеханики</div>
             </section>
           </div>
           <div class="c3b rv" style="--d:7">
@@ -1115,7 +1121,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           </div>
         </div>
       </div>
-      <div class="foot sans"><span>Источник: ВОЗ, концепция внутреннего потенциала (intrinsic capacity), 2015</span><span>Биомеханическая оценка дополняет клиническую диагностику: для медицинского центра это партнёр, а не конкурент</span></div>
+      <div class="foot sans"><span>Источники: ВОЗ, доклад о старении и здоровье (2015), ICOPE (2019, 2024)</span><span>Биомеханика и клиническая диагностика дополняют друг друга: вместе они дают полную картину здоровья</span></div>
 
       
     </section>
