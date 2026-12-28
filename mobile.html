@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#2a221c" />
   <meta name="format-detection" content="telephone=no, date=no, address=no, email=no" />
-  <title>Формула вечного движения · мобильная · 30 слайдов</title>
+  <title>Формула вечного движения · мобильная · 31 слайд</title>
   <meta name="description" content="Longevity и биомеханика: как измерить качество движения и сохранить его на годы. Автор — Павел Жаловский, Дубай, 2026." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Формула вечного движения" />
@@ -781,6 +781,31 @@ a[href^="tel"],a[x-apple-data-detectors]{color:inherit !important;text-decoratio
 .vendor-meta h3{margin:4px 0 6px;font-size:16px}
 .vendor-meta p{margin:0;color:var(--text-muted);line-height:1.45}
 
+/* ai twin */
+.ait{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);gap:30px;flex:1;min-height:0}
+.ait__col{position:relative;background:var(--bg-paper);border:1px solid var(--hairline);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.ait__col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;flex:1;justify-content:space-between;gap:8px}
+.ait__col li{display:flex;flex-direction:column;gap:1px;padding-left:12px;border-left:2px solid var(--accent-line)}
+.ait__col b{font-size:15px;line-height:1.3;color:var(--espresso)}
+.ait__col li span{font-size:13px;line-height:1.4;color:var(--text-muted)}
+.ait__col--out{background:var(--bg-linen);border-color:var(--accent-line)}
+.ait .kicker{margin:0}
+.ait__col:not(:last-child)::after{content:"→";position:absolute;right:-24px;top:50%;transform:translateY(-50%);font-size:20px;line-height:1;color:var(--sage)}
+.ait__twin{background:var(--chocolate);border-color:var(--chocolate);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);align-items:center;gap:14px}
+.ait__twin .kicker{color:var(--sand)}
+.ait__twin h3{margin:4px 0 6px;font-family:"Cormorant Garamond",Georgia,serif;font-size:27px;line-height:1.08;font-weight:500;color:#f6f1e7}
+.ait__twin p{margin:0;font-size:13px;line-height:1.45;color:#d6cec0}
+.ait__twin ul{flex:none;margin-top:10px;gap:5px}
+.ait__twin li{border-color:rgba(183,156,114,.55);font-size:13px;line-height:1.35;color:#f3ede2}
+.ait__twin svg{width:100%;height:auto;max-height:250px;display:block}
+.ait__ev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ait__ev>div{background:var(--bg-paper);border:1px solid var(--hairline);border-radius:12px;padding:11px 16px;display:flex;flex-direction:column;gap:3px}
+.ait__ev strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:25px;line-height:1.05;font-weight:500;color:var(--sage)}
+.ait__ev span{font-size:13px;line-height:1.4;color:var(--text-ink)}
+.ait__ev a{font-size:12px;font-weight:600;color:var(--sage);text-decoration:none;border-bottom:1px solid var(--accent-line);align-self:flex-start}
+.slide.is-active .ait__scan{animation:aitScan 5s ease-in-out infinite alternate}
+@keyframes aitScan{from{transform:translateY(0)}to{transform:translateY(176px)}}
+@media all{.ait{grid-template-columns:1fr;gap:34px}.ait__ev{grid-template-columns:1fr}.ait__col:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-27px;transform:translateX(-50%)}.ait__twin svg{max-height:210px}}
 /* launch */
 .phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;flex:1}
 .phase{background:var(--bg-paper);border:1px solid var(--hairline);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:8px;position:relative}
@@ -1116,7 +1141,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title rv" style="--d:1">Дубай делает долголетие отдельной отраслью</h2>
           <p class="sub sans rv" style="--d:2">В июне 2026 года появился первый в мире профильный регулятор сектора</p>
         </div>
-        <span class="badge sans">02 / 30</span>
+        <span class="badge sans">02 / 31</span>
       </div>
       <div class="body sans">
         <div class="now-grid">
@@ -1149,7 +1174,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title rv" style="--d:1">Longevity начинается с движения</h2>
           <p class="sub sans rv" style="--d:2">Longevity — продление периода здоровой жизни (healthspan). Всемирная организация здравоохранения (ВОЗ) оценивает его через индивидуальную жизнеспособность (intrinsic capacity). Данный проект сфокусирован на одной из пяти её составляющих — двигательной функции</p>
         </div>
-        <span class="badge sans">03 / 30</span>
+        <span class="badge sans">03 / 31</span>
       </div>
       <div class="body sans body--fill">
         <div class="c3x">
@@ -1179,7 +1204,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title rv" style="--d:1">Пять фактов, которые меняют взгляд на долголетие</h2>
           <p class="sub sans rv" style="--d:2">Скорость ходьбы, сила, выносливость и мощность — маркеры состояния организма, а падения — главный риск, когда они слабеют</p>
         </div>
-        <span class="badge sans">04 / 30</span>
+        <span class="badge sans">04 / 31</span>
       </div>
       <div class="body sans body--fill"><div class="facts"><article class="fact rv" style="--d:2">
             <div class="fact__num">−<span data-count="12">0</span>%</div>
@@ -1287,7 +1312,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title rv" style="--d:1">Один проект — три направления</h2>
           <p class="sub sans rv" style="--d:2">Запускаются параллельно, работают на общих данных и общем оборудовании</p>
         </div>
-        <span class="badge sans">06 / 30</span>
+        <span class="badge sans">06 / 31</span>
       </div>
       <div class="body sans">
         <div class="pillars">
@@ -1335,7 +1360,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title">Карта биомеханической лаборатории</h2>
           <p class="sub sans">Нажмите «+», чтобы узнать, что измеряет каждый комплекс</p>
         </div>
-        <span class="badge sans">07 / 30</span>
+        <span class="badge sans">07 / 31</span>
       </div>
       <div class="lab-foot sans">
         <div class="lab-progress"><span id="labCount">Изучено 0 / 9</span><span class="lab-dots" id="labDots"></span></div>
@@ -1353,7 +1378,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title rv" style="--d:1">Захват движения и силовые платформы</h2>
           <p class="sub sans rv" style="--d:2">Камеры показывают, как двигаются суставы, а платформы в полу — с какой силой стопа давит на опору при ходьбе, беге и прыжке</p>
         </div>
-        <span class="badge sans">08 / 30</span>
+        <span class="badge sans">08 / 31</span>
       </div>
       <div class="body sans">
         <div class="eq">
@@ -1404,7 +1429,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title rv" style="--d:1">Прыжок, мощность и нейромышечный отклик</h2>
           <p class="sub sans rv" style="--d:2">Не «насколько сильный», а «насколько быстро включается»</p>
         </div>
-        <span class="badge sans">09 / 30</span>
+        <span class="badge sans">09 / 31</span>
       </div>
       <div class="body sans">
         <div class="eq">
@@ -1448,7 +1473,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title rv" style="--d:1">Опора: педобарография и стабилометрия</h2>
           <p class="sub sans rv" style="--d:2">Где перегружена стопа и насколько устойчиво человек стоит</p>
         </div>
-        <span class="badge sans">10 / 30</span>
+        <span class="badge sans">10 / 31</span>
       </div>
       <div class="body sans">
         <div class="eq">
@@ -1493,7 +1518,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title rv" style="--d:1">Спироэргометрия: VO2 max и пороги</h2>
           <p class="sub sans rv" style="--d:2">Газоанализ по каждому вдоху под нарастающей нагрузкой</p>
         </div>
-        <span class="badge sans">11 / 30</span>
+        <span class="badge sans">11 / 31</span>
       </div>
       <div class="body sans">
         <div class="eq">
@@ -1528,7 +1553,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title rv" style="--d:1">Оптическая топография спины и антропометрия</h2>
           <p class="sub sans rv" style="--d:2">Геометрия тела без рентгена — можно повторять хоть каждый месяц</p>
         </div>
-        <span class="badge sans">12 / 30</span>
+        <span class="badge sans">12 / 31</span>
       </div>
       <div class="body sans">
         <div class="eq">
@@ -1595,7 +1620,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title rv" style="--d:1">Сенсорные корты и когнитивно‑моторный тренинг</h2>
           <p class="sub sans rv" style="--d:2">Реакция, внимание и решение в движении — измеримо и тренируемо</p>
         </div>
-        <span class="badge sans">13 / 30</span>
+        <span class="badge sans">13 / 31</span>
       </div>
       <div class="body sans">
         <div class="eq">
@@ -1619,7 +1644,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title rv" style="--d:1">Стопа — фундамент движения</h2>
           <p class="sub sans rv" style="--d:2">Проблемы со стопами встречаются часто, а с возрастом влияют на походку, баланс и риск падений</p>
         </div>
-        <span class="badge sans">14 / 30</span>
+        <span class="badge sans">14 / 31</span>
       </div>
       <div class="body sans">
         <div class="foot-grid">
@@ -1659,7 +1684,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title rv" style="--d:1">Индивидуальные стельки: от данных к продукту</h2>
           <p class="sub sans rv" style="--d:2">Диагностика превращается в физический продукт, который клиент носит каждый день</p>
         </div>
-        <span class="badge sans">15 / 30</span>
+        <span class="badge sans">15 / 31</span>
       </div>
       <div class="body sans">
         <div class="osteps2"><div class="osteps2__line"></div><div class="ostep2 rv" style="--d:2">
@@ -1760,7 +1785,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title rv" style="--d:1">Стельки для спортсменов</h2>
           <p class="sub sans rv" style="--d:2">В спорте стелька помогает предотвращать травмы и сохранять устойчивость в игровых движениях</p>
         </div>
-        <span class="badge sans">16 / 30</span>
+        <span class="badge sans">16 / 31</span>
       </div>
       <div class="body sans">
         <div class="spi-grid">
@@ -1800,7 +1825,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title rv" style="--d:1">Оборудование в работе</h2>
           <p class="sub sans rv" style="--d:2">Переключайте вкладки, чтобы посмотреть ролики</p>
         </div>
-        <span class="badge sans">17 / 30</span>
+        <span class="badge sans">17 / 31</span>
       </div>
       <div class="body sans">
         <div class="vendor-tabs rv" style="--d:2" role="tablist">
@@ -1836,7 +1861,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           <h2 class="title rv" style="--d:1">От догадок к измеримому результату</h2>
           <p class="sub sans rv" style="--d:2">Узнать → скорректировать → подтвердить, и так по кругу</p>
         </div>
-        <span class="badge sans">18 / 30</span>
+        <span class="badge sans">18 / 31</span>
       </div>
       <div class="body sans">
         <div class="journey"><div class="journey__line"><i></i></div><div class="jstep rv" style="--d:3"><div class="jstep__dot"></div><div class="jstep__when">День 0</div><h4>Базовый замер</h4><p>Платформы, давление, CPET, реакция → паспорт здоровья</p></div><div class="jstep rv" style="--d:4"><div class="jstep__dot"></div><div class="jstep__when">Недели 1–12</div><h4>Целевой курс</h4><p>2–3 занятия в неделю под выявленные дефициты</p></div><div class="jstep rv" style="--d:5"><div class="jstep__dot"></div><div class="jstep__when">Месяц 3</div><h4>Повторный замер</h4><p>Те же тесты — видно, что изменилось в цифрах</p></div><div class="jstep rv" style="--d:6"><div class="jstep__dot"></div><div class="jstep__when">Каждые 3–6 мес.</div><h4>Калибровка</h4><p>Поддерживающие занятия раз в неделю, программу корректируют по повторному замеру</p></div></div>
@@ -1857,14 +1882,39 @@ body.m{background:#efe9df;overflow-x:hidden}
       
     </section>
     <!-- 19 -->
+    <section class="slide " data-title="ИИ и цифровой двойник">
+      <div class="head">
+        <div>
+          <div class="kicker sans rv" style="--d:0">19 · ИИ и диагностика</div>
+          <h2 class="title rv" style="--d:1">ИИ связывает диагностику и longevity</h2>
+          <p class="sub sans rv" style="--d:2">Разрозненные замеры складываются в цифрового двойника: по нему видно, как тело меняется с годами</p>
+        </div>
+        <span class="badge sans">19 / 31</span>
+      </div>
+      <div class="body sans">
+        <div class="ait">
+          <div class="ait__col rv" style="--d:2"><div class="kicker">Диагностика</div><ul><li><b>Движение и походка</b><span>камеры, силовые платформы</span></li><li><b>Опора и баланс</b><span>карта давления, стабилометрия</span></li><li><b>Выносливость</b><span>CPET, пульсовые зоны</span></li><li><b>Общее здоровье</b><span>анализы, снимки, носимые устройства</span></li></ul></div>
+          <div class="ait__col ait__twin rv" style="--d:3"><svg viewBox="10 4 222 236" role="img" aria-label="Человек и его цифровой двойник: точки суставов связаны между собой"><g stroke="#b79c72" stroke-width="1" stroke-dasharray="2 4" opacity=".55"><line x1="68" y1="52" x2="166" y2="52"/><line x1="64" y1="112" x2="162" y2="112"/><line x1="98" y1="196" x2="196" y2="196"/></g><g stroke="#e9dcc3" stroke-width="5" stroke-linecap="round" fill="none"><circle cx="66" cy="30" r="13"/><line x1="62" y1="52" x2="58" y2="112"/><line x1="58" y1="112" x2="80" y2="150"/><line x1="80" y1="150" x2="92" y2="196"/><line x1="92" y1="196" x2="108" y2="194"/><line x1="58" y1="112" x2="52" y2="154"/><line x1="52" y1="154" x2="28" y2="190"/><line x1="28" y1="190" x2="36" y2="204"/><line x1="62" y1="52" x2="42" y2="82"/><line x1="42" y1="82" x2="34" y2="110"/><line x1="62" y1="52" x2="80" y2="80"/><line x1="80" y1="80" x2="98" y2="100"/></g><g fill="#e9dcc3"><circle cx="62" cy="52" r="3.4"/><circle cx="58" cy="112" r="3.4"/><circle cx="80" cy="150" r="3.4"/><circle cx="92" cy="196" r="3.4"/><circle cx="108" cy="194" r="3.4"/><circle cx="52" cy="154" r="3.4"/><circle cx="28" cy="190" r="3.4"/><circle cx="36" cy="204" r="3.4"/><circle cx="42" cy="82" r="3.4"/><circle cx="34" cy="110" r="3.4"/><circle cx="80" cy="80" r="3.4"/><circle cx="98" cy="100" r="3.4"/></g><g stroke="#a8c5b4" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="4 4"><circle cx="176" cy="30" r="13"/><line x1="172" y1="52" x2="168" y2="112"/><line x1="168" y1="112" x2="190" y2="150"/><line x1="190" y1="150" x2="202" y2="196"/><line x1="202" y1="196" x2="218" y2="194"/><line x1="168" y1="112" x2="162" y2="154"/><line x1="162" y1="154" x2="138" y2="190"/><line x1="138" y1="190" x2="146" y2="204"/><line x1="172" y1="52" x2="152" y2="82"/><line x1="152" y1="82" x2="144" y2="110"/><line x1="172" y1="52" x2="190" y2="80"/><line x1="190" y1="80" x2="208" y2="100"/></g><g fill="#7fd0ab"><circle cx="172" cy="52" r="3.4"/><circle cx="168" cy="112" r="3.4"/><circle cx="190" cy="150" r="3.4"/><circle cx="202" cy="196" r="3.4"/><circle cx="218" cy="194" r="3.4"/><circle cx="162" cy="154" r="3.4"/><circle cx="138" cy="190" r="3.4"/><circle cx="146" cy="204" r="3.4"/><circle cx="152" cy="82" r="3.4"/><circle cx="144" cy="110" r="3.4"/><circle cx="190" cy="80" r="3.4"/><circle cx="208" cy="100" r="3.4"/></g><line class="ait__scan" x1="126" x2="226" y1="22" y2="22" stroke="#7fd0ab" stroke-width="1.5" opacity=".7"/><g font-family="Inter, sans-serif" font-size="15" text-anchor="middle"><text x="64" y="230" fill="#e9dcc3">человек</text><text x="176" y="230" fill="#a8c5b4">двойник</text></g></svg><div><div class="kicker">ИИ</div><h3>Цифровой двойник</h3><p>Виртуальная модель человека, которая обновляется с каждым замером</p><ul><li>сводит данные вместе</li><li>сравнивает с прошлыми замерами</li><li>ищет скрытые связи</li></ul></div></div>
+          <div class="ait__col ait__col--out rv" style="--d:4"><div class="kicker">Longevity</div><ul><li><b>Ранний сигнал</b><span>отклонение можно заметить до жалоб</span></li><li><b>Личная программа</b><span>нагрузка, восстановление, стельки по данным человека</span></li><li><b>Прогноз</b><span>как решения могут повлиять на риски; это направление ещё исследуют</span></li></ul></div>
+        </div>
+        <div class="ait__ev">
+          <div class="rv" style="--d:5"><strong>3 328 человек</strong><span>ИИ нашёл в их движениях связь с показателями здоровья 18 систем организма</span><a href="https://www.nature.com/articles/s41591-026-04724-9" target="_blank" rel="noopener">Nature Medicine, 11.2026 ↗</a></div>
+          <div class="rv" style="--d:6"><strong>2 смартфона</strong><span>Система OpenCap по видео рассчитывает углы суставов и усилия мышц</span><a href="https://news.stanford.edu/stories/2026/03/scott-delp-movement-medicine-longevity-research" target="_blank" rel="noopener">Стэнфорд, 03.2026 ↗</a></div>
+          <div class="rv" style="--d:7"><strong>Уже в Дубае</strong><span>Сеть Longevium разрабатывает цифрового двойника пациента</span><a href="https://gulfnews.com/uae/health/can-a-digital-twin-help-you-track-your-health-1.500773012" target="_blank" rel="noopener">Gulf News, 12.2026 ↗</a></div>
+        </div>
+        <div class="insight rv" style="--d:8"><span class="insight__k">Для проекта</span><span>Лаборатория может дать двойнику точные повторные данные о движении, которых нет в анализах крови. ИИ помогает увидеть картину, решение принимает врач.</span></div>
+      </div>
+      <div class="foot sans"><span>Источники: Nature Medicine, Stanford Report, Gulf News</span><span>Прогнозы ИИ требуют клинической проверки</span></div>
+    </section>
+    <!-- 20 -->
     <section class="slide " data-title="Падел-клуб: применение оборудования">
       <div class="head">
         <div>
-          <div class="kicker sans rv" style="--d:0">19 · Канал</div>
+          <div class="kicker sans rv" style="--d:0">20 · Канал</div>
           <h2 class="title rv" style="--d:1">Падел-клуб как площадка для диагностики</h2>
           <p class="sub sans rv" style="--d:2">Пилотный формат: компактное оборудование и проверка спроса на действующей площадке</p>
         </div>
-        <span class="badge sans">19 / 30</span>
+        <span class="badge sans">20 / 31</span>
       </div>
       <div class="body sans">
         <div class="padel">
@@ -1886,15 +1936,15 @@ body.m{background:#efe9df;overflow-x:hidden}
 
       
     </section>
-    <!-- 20 -->
+    <!-- 21 -->
     <section class="slide " data-title="Гольф — второй канал">
       <div class="head">
         <div>
-          <div class="kicker sans rv" style="--d:0">20 · Канал</div>
+          <div class="kicker sans rv" style="--d:0">21 · Канал</div>
           <h2 class="title rv" style="--d:1">Гольф — аудитория старше и состоятельнее</h2>
           <p class="sub sans rv" style="--d:2">Второй канал после падела: гольфисты — готовые клиенты longevity</p>
         </div>
-        <span class="badge sans">20 / 30</span>
+        <span class="badge sans">21 / 31</span>
       </div>
       <div class="body sans">
         <div class="padel">
@@ -1916,15 +1966,15 @@ body.m{background:#efe9df;overflow-x:hidden}
 
       
     </section>
-    <!-- 21 -->
+    <!-- 22 -->
     <section class="slide " data-title="Мировые эталоны биомеханики">
       <div class="head">
         <div>
-          <div class="kicker sans rv" style="--d:0">21 · Мировые эталоны</div>
+          <div class="kicker sans rv" style="--d:0">22 · Мировые эталоны</div>
           <h2 class="title rv" style="--d:1">Где биомеханика — часть больничного протокола</h2>
           <p class="sub sans rv" style="--d:2">Три клиники, где анализ движения встроен в лечение и реабилитацию</p>
         </div>
-        <span class="badge sans">21 / 30</span>
+        <span class="badge sans">22 / 31</span>
       </div>
       <div class="body sans"><div class="grid-3">
         <article class="clinic  rv" style="--d:2">
@@ -1952,15 +2002,15 @@ body.m{background:#efe9df;overflow-x:hidden}
 
       
     </section>
-    <!-- 22 -->
+    <!-- 23 -->
     <section class="slide " data-title="Longevity-клиники мира">
       <div class="head">
         <div>
-          <div class="kicker sans rv" style="--d:0">22 · Longevity в мире</div>
+          <div class="kicker sans rv" style="--d:0">23 · Longevity в мире</div>
           <h2 class="title rv" style="--d:1">Функциональная оценка уже входит в премиум-чекапы</h2>
           <p class="sub sans rv" style="--d:2">Пока это в основном скрининговые тесты, а инструментальная биомеханика, по открытым данным, встречается редко</p>
         </div>
-        <span class="badge sans">22 / 30</span>
+        <span class="badge sans">23 / 31</span>
       </div>
       <div class="body sans"><div class="grid-2 lw">
         <article class="clinic  rv" style="--d:2">
@@ -1982,15 +2032,15 @@ body.m{background:#efe9df;overflow-x:hidden}
 
       
     </section>
-    <!-- 23 -->
+    <!-- 24 -->
     <section class="slide " data-title="Рынок Дубая: игроки">
       <div class="head">
         <div>
-          <div class="kicker sans rv" style="--d:0">23 · Рынок Дубая</div>
+          <div class="kicker sans rv" style="--d:0">24 · Рынок Дубая</div>
           <h2 class="title rv" style="--d:1">Рынок Дубая: биомеханика, longevity и performance</h2>
           <p class="sub sans rv" style="--d:2">Биомеханику, longevity и тренировки предлагают разные компании, а&nbsp;единого проекта, который объединяет все три направления, по&nbsp;открытым данным пока нет</p>
         </div>
-        <span class="badge sans">23 / 30</span>
+        <span class="badge sans">24 / 31</span>
       </div>
       <div class="body sans">
         <div class="lmap">
@@ -2003,15 +2053,15 @@ body.m{background:#efe9df;overflow-x:hidden}
       <div class="foot sans"><span>Источники: сайты клиник, Doctify, Zawya, Gulf News, Khaleej Times, VO2 Master</span><span>Подробно о ключевых игроках — на следующих слайдах</span></div>
       
     </section>
-    <!-- 24 -->
+    <!-- 25 -->
     <section class="slide " data-title="Кейс DISC: модель уже работает в Дубае">
       <div class="head">
         <div>
-          <div class="kicker sans rv" style="--d:0">24 · Кейс</div>
+          <div class="kicker sans rv" style="--d:0">25 · Кейс</div>
           <h2 class="title rv" style="--d:1">DISC: модель уже работает в Дубае</h2>
           <p class="sub sans rv" style="--d:2">Ближайший аналог на рынке — и лучшее доказательство спроса</p>
         </div>
-        <span class="badge sans">24 / 30</span>
+        <span class="badge sans">25 / 31</span>
       </div>
       <div class="body sans">
         <div class="disc">
@@ -2044,15 +2094,15 @@ body.m{background:#efe9df;overflow-x:hidden}
 
       
     </section>
-    <!-- 25 -->
+    <!-- 26 -->
     <section class="slide " data-title="Прямые конкуренты в биомеханике">
       <div class="head">
         <div>
-          <div class="kicker sans rv" style="--d:0">25 · Конкуренты</div>
+          <div class="kicker sans rv" style="--d:0">26 · Конкуренты</div>
           <h2 class="title rv" style="--d:1">Прямые конкуренты в биомеханике</h2>
           <p class="sub sans rv" style="--d:2">Те, кто уже продаёт диагностику движения в Дубае</p>
         </div>
-        <span class="badge sans">25 / 30</span>
+        <span class="badge sans">26 / 31</span>
       </div>
       <div class="body sans">
         <div class="cgrid cgrid--6">
@@ -2092,15 +2142,15 @@ body.m{background:#efe9df;overflow-x:hidden}
       <div class="foot sans"><span>Источники: сайты клиник, Doctify (рейтинги на момент проверки)</span><span>Плашка показывает, какие услуги совпадают с предлагаемым проектом</span></div>
       
     </section>
-    <!-- 26 -->
+    <!-- 27 -->
     <section class="slide " data-title="Будущие конкуренты: longevity-сети">
       <div class="head">
         <div>
-          <div class="kicker sans rv" style="--d:0">26 · Будущие конкуренты</div>
+          <div class="kicker sans rv" style="--d:0">27 · Будущие конкуренты</div>
           <h2 class="title rv" style="--d:1">Longevity-сети, которые могут выйти в биомеханику</h2>
           <p class="sub sans rv" style="--d:2">Сегодня работают с биохимией, завтра им понадобится инструментальная биомеханика</p>
         </div>
-        <span class="badge sans">26 / 30</span>
+        <span class="badge sans">27 / 31</span>
       </div>
       <div class="body sans">
         <div class="cgrid">
@@ -2133,15 +2183,15 @@ body.m{background:#efe9df;overflow-x:hidden}
       <div class="foot sans"><span>Источники: Zawya, Gulf News, Entrepreneur ME, Khaleej Times, Health Club Management</span><span>Чем раньше запуск, тем выше шанс стать партнёром, а не догонять</span></div>
       
     </section>
-    <!-- 27 -->
+    <!-- 28 -->
     <section class="slide " data-title="Цены на рынке ОАЭ">
       <div class="head">
         <div>
-          <div class="kicker sans rv" style="--d:0">27 · Цены</div>
+          <div class="kicker sans rv" style="--d:0">28 · Цены</div>
           <h2 class="title rv" style="--d:1">Сколько клиенты в ОАЭ уже платят</h2>
           <p class="sub sans rv" style="--d:2">Публичные цены клиник ОАЭ на похожие услуги, в дирхамах</p>
         </div>
-        <span class="badge sans">27 / 30</span>
+        <span class="badge sans">28 / 31</span>
       </div>
       <div class="body sans">
         <div class="pgrid">
@@ -2156,15 +2206,15 @@ body.m{background:#efe9df;overflow-x:hidden}
 
       
     </section>
-    <!-- 28 -->
+    <!-- 29 -->
     <section class="slide " data-title="Карта позиционирования">
       <div class="head">
         <div>
-          <div class="kicker sans rv" style="--d:0">28 · Позиционирование</div>
+          <div class="kicker sans rv" style="--d:0">29 · Позиционирование</div>
           <h2 class="title rv" style="--d:1">Где проект на карте рынка</h2>
           
         </div>
-        <span class="badge sans">28 / 30</span>
+        <span class="badge sans">29 / 31</span>
       </div>
       <div class="body sans">
         <div class="pos-wrap">
@@ -2188,15 +2238,15 @@ body.m{background:#efe9df;overflow-x:hidden}
 
       
     </section>
-    <!-- 29 -->
+    <!-- 30 -->
     <section class="slide " data-title="Параллельный запуск">
       <div class="head">
         <div>
-          <div class="kicker sans rv" style="--d:0">29 · Запуск</div>
+          <div class="kicker sans rv" style="--d:0">30 · Запуск</div>
           <h2 class="title rv" style="--d:1">Направления можно запустить параллельно</h2>
           <p class="sub sans rv" style="--d:2">Они работают на общих данных, и каждое развивается в своём темпе</p>
         </div>
-        <span class="badge sans">29 / 30</span>
+        <span class="badge sans">30 / 31</span>
       </div>
       <div class="body sans">
         <div class="lanes"><div class="lanes__h" aria-hidden="true"><i></i><span>Старт</span><span>Развитие</span></div><article class="lane rv" style="--d:2"><h3>Диагностика движения</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>Силовые платформы</li><li>Карта давления стопы</li><li>Спироэргометрия (CPET)</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Захват движения и топография спины</p></div></article><article class="lane rv" style="--d:3"><h3>Индивидуальные стельки</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>3D-скан стопы</li><li>Назначение врача</li><li>Изготовление у партнёра</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Собственное производство</p></div></article><article class="lane rv" style="--d:4"><h3>Программы долголетия</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>Движение</li><li>Питание</li><li>Наблюдение врача</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Повторные замеры <span style="white-space:nowrap">каждые 3–6 месяцев</span></p></div></article><article class="lane lane--out rv" style="--d:5"><h3>Спортивные клубы</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>Сенсорный корт</li><li>Скрининг за&nbsp;20&nbsp;минут</li><li>Пилот с&nbsp;1–2 клубами</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Падел, футбольные академии, большой теннис, крикет, гольф‑клубы, бег, фитнес‑сети</p></div></article></div>
@@ -2206,7 +2256,7 @@ body.m{background:#efe9df;overflow-x:hidden}
 
       
     </section>
-    <!-- 30 -->
+    <!-- 31 -->
     <section class="slide slide--cover slide--final" data-title="Формула вечного движения">
       <div class="cover-photo cover-photo--final" aria-hidden="true"><img src="lab.jpg" alt="" /></div>
       <div class="cover-inner">
@@ -2221,7 +2271,7 @@ body.m{background:#efe9df;overflow-x:hidden}
     <div class="nav-group"><button id="gridBtn" type="button" class="btn">☰ Содержание</button><button id="fsBtn" type="button" class="btn">Полный экран (F)</button><button id="notesBtn" type="button" class="btn btn--notes">Заметки (N)</button><button id="presBtn" type="button" class="btn btn--notes">Окно докладчика (P)</button><span id="slideName" class="slide-name"></span></div>
     <div class="nav-group">
       <button id="prevBtn" type="button" class="btn" aria-label="Назад">↑</button>
-      <span id="counter" class="counter">01 / 30</span>
+      <span id="counter" class="counter">01 / 31</span>
       <button id="nextBtn" type="button" class="btn btn--primary" aria-label="Далее">↓</button>
     </div>
   </nav>
