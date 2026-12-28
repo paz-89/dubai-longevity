@@ -441,6 +441,10 @@ input[type=range]{accent-color:var(--sage);width:100%}
 
 /* slide 3 v3 */
 .c3x{display:flex;flex-direction:column;gap:14px;flex:1;min-height:0}
+.c3x__cap{font-size:16px;font-weight:600;line-height:1.3;color:var(--espresso)}
+.c3x__cap--p{color:#24493c}.c3x__cap--o{font-weight:500;color:var(--text-muted)}
+@media (min-width:861px){.c3x__grid{grid-template-rows:auto minmax(0,1fr);row-gap:10px!important}.c3x__cap--p{grid-area:1/1}.c3m{grid-area:2/1}.c3x__cap--o{grid-area:1/2}.c3x__others{grid-area:2/2}}
+.c3x__others .c3d{background:transparent}
 .c3x__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px;flex:1;min-height:0}
 .c3x__others{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px;min-height:0}
 .c3d{position:relative;border:1px solid var(--hairline);border-radius:14px;background:var(--bg-paper);padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-height:0}
@@ -474,7 +478,7 @@ input[type=range]{accent-color:var(--sage);width:100%}
 .c3m h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
 .c3m h3 small{color:#3c5a4d}
 .c3d__n--loc{width:26px;height:26px;font-size:13px;background:#2d7a62;border-color:#2d7a62;color:#fff}
-@media (min-width:861px){.slide .c3d{padding:20px 22px;gap:10px}.slide .c3d h4{font-size:29px}.slide .c3d h4 small,.slide .c3m h3 small{font-size:13.5px}.slide .c3d p{font-size:17px;line-height:1.4}.slide .c3d__how{font-size:15px}.slide .c3d__how span,.slide .c3m__how span{font-size:13px}.slide .c3m{padding:20px 26px;gap:12px}.slide .c3m h3{font-size:42px}.slide .c3m__lead{font-size:16.5px}.slide .c3m ul{gap:12px}.slide .c3m li b{font-size:17px}.slide .c3m li span{font-size:14.5px}.slide .c3m__how{font-size:15px}}
+@media (min-width:861px){.slide .c3d{padding:20px 22px;gap:10px}.slide .c3d h4{font-size:25px;color:#5d5248}.slide .c3d h4 small,.slide .c3m h3 small{font-size:13.5px}.slide .c3d p{font-size:15.5px;line-height:1.4}.slide .c3d__how{font-size:14px}.slide .c3d__how span,.slide .c3m__how span{font-size:13px}.slide .c3m{padding:20px 26px;gap:12px}.slide .c3m h3{font-size:42px}.slide .c3m__lead{font-size:16.5px}.slide .c3m ul{gap:12px}.slide .c3x{gap:10px}.slide .c3m li b{font-size:17px}.slide .c3m li span{font-size:14.5px}.slide .c3m__how{font-size:15px}}
 .c3d__def{font-size:12.5px;line-height:1.35;font-style:italic;color:var(--text-muted)}
 .c3n{display:flex;flex-direction:column;gap:14px;flex:1;min-height:0}
 .c3n__top{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.6fr);gap:22px;flex:1;min-height:0}
@@ -1002,20 +1006,21 @@ body.show-notes-ui .btn--notes{display:inline-block}
         <div>
           <div class="kicker sans rv" style="--d:0">03 · Концепция</div>
           <h2 class="title rv" style="--d:1">Longevity начинается с движения</h2>
-          <p class="sub sans rv" style="--d:2">Longevity — продление периода здоровой жизни (healthspan). ВОЗ оценивает его через индивидуальную жизнеспособность (intrinsic capacity): пять составляющих. Данный проект сфокусирован на одной из них — двигательной функции</p>
+          <p class="sub sans rv" style="--d:2">Longevity — продление периода здоровой жизни (healthspan). ВОЗ оценивает его через индивидуальную жизнеспособность (intrinsic capacity), в которой пять составляющих. Данный проект сфокусирован на одной из них — двигательной функции</p>
         </div>
         <span class="badge sans">03 / 30</span>
       </div>
       <div class="body sans body--fill">
         <div class="c3x">
           <div class="c3x__grid">
+            <div class="c3x__cap c3x__cap--p rv" style="--d:1">Фокус проекта: одна составляющая из пяти</div>
             <section class="c3m rv" style="--d:2">
-              <div class="c3m__tag">Направление проекта</div>
               <h3><i class="c3d__n c3d__n--loc">1</i>Двигательная функция<small>по ВОЗ: locomotion</small></h3>
               <p class="c3m__lead">Напрямую связана с риском падений. Её объективно оценивают инструментально и улучшают тренировками</p>
               <ul><li><b>Мышечная сила и мощность</b><span>конечности и корпус; слабость повышает риск падений</span></li><li><b>Равновесие</b><span>постуральный контроль в покое и в движении</span></li><li><b>Выносливость</b><span>способность долго поддерживать нагрузку</span></li><li><b>Функция мышц и суставов</b><span>подвижность и согласованная работа в движении</span></li></ul>
               <div class="c3m__how"><span>Как оценивают</span>экспресс-скрининг ВОЗ дополняет лаборатория: силовые платформы, анализ походки и опоры, CPET</div>
             </section>
+            <div class="c3x__cap c3x__cap--o rv" style="--d:2">Остальные четыре составляющие по ВОЗ — для общей картины</div>
             <div class="c3x__others"><article class="c3d rv" style="--d:3"><h4><i class="c3d__n">2</i>Когнитивная<small>по ВОЗ: cognition</small></h4><p>память, внимание, мышление</p><div class="c3d__how"><span>Как оценивают</span>когнитивные тесты (MMSE)</div></article><article class="c3d rv" style="--d:4"><h4><i class="c3d__n">3</i>Психологическая<small>по ВОЗ: psychological</small></h4><p>настроение, депрессивные симптомы</p><div class="c3d__how"><span>Как оценивают</span>опросники (GDS-15)</div></article><article class="c3d rv" style="--d:5"><h4><i class="c3d__n">4</i>Сенсорная<small>по ВОЗ: vision, hearing</small></h4><p>зрение и слух</p><div class="c3d__how"><span>Как оценивают</span>проверка зрения и слуха</div></article><article class="c3d rv" style="--d:6"><h4><i class="c3d__n">5</i>Жизненная энергия<small>по ВОЗ: vitality</small></h4><p>энергия организма и обмен веществ: питание, вес, гормоны</p><div class="c3d__how"><span>Как оценивают</span>масса тела, аппетит, анализы крови, биологический возраст</div></article></div>
           </div>
 </div>
