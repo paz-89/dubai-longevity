@@ -441,6 +441,71 @@ input[type=range]{accent-color:var(--sage);width:100%}
 .fact__lab b{font-weight:600;color:#a8c5b4}
 
 /* slide 3 v3 */
+.c3x{display:flex;flex-direction:column;gap:14px;flex:1;min-height:0}
+.c3x__grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;flex:1;min-height:0}
+.c3x__others{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px;min-height:0}
+.c3d{position:relative;border:1px solid var(--hairline);border-radius:14px;background:var(--bg-paper);padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-height:0}
+.c3d h4{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:25px;font-weight:500;line-height:1.05;color:var(--espresso)}
+.c3d p{margin:0;font-size:14px;line-height:1.35;color:var(--text);flex:1}
+.c3d__how{font-size:13px;line-height:1.3;color:var(--text-muted);padding-top:8px;border-top:1px solid var(--hairline)}
+.c3d__how span,.c3m__how span{display:block;font-size:12px;font-weight:600;color:#8a7356;margin-bottom:1px}
+.c3d__tag{align-self:flex-start;font-style:normal;font-size:11.5px;font-weight:600;color:#7a6343;background:#efe4d0;border-radius:999px;padding:3px 9px}
+.c3m{border-radius:16px;background:#eef3ef;border:1px solid #8fb3a0;box-shadow:0 0 0 1px #8fb3a0 inset;padding:16px 22px;display:flex;flex-direction:column;gap:8px;min-height:0}
+.c3m__tag{align-self:flex-start;font-size:12px;font-weight:600;color:#fff;background:#2d7a62;border-radius:999px;padding:3px 11px}
+.c3m h3{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:36px;font-weight:500;line-height:1;color:#24493c}
+.c3m__lead{margin:0;font-size:14.5px;line-height:1.4;color:#2f3d36}
+.c3m ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;flex:1;justify-content:center}
+.c3m li{display:flex;flex-direction:column;gap:1px;padding-left:12px;border-left:2px solid #9cc2ae}
+.c3m li b{font-size:15px;font-weight:600;color:#1f3a30;line-height:1.25}
+.c3m li span{font-size:13px;line-height:1.3;color:#4e6359}
+.c3m__how{font-size:13px;line-height:1.3;color:#3c5a4d;padding-top:8px;border-top:1px solid rgba(45,107,85,.2)}
+.c3m__how span{color:#2d6b55}
+.c3b{display:grid;grid-template-columns:128px 1fr auto 1fr auto 1fr;align-items:center;gap:14px;background:var(--chocolate);border-radius:16px;padding:14px 22px}
+.c3b__lbl{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;line-height:1.5;color:#bfb4a2}
+.c3b__s{display:flex;align-items:center;gap:10px}
+.c3b__s b{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(214,190,150,.5);color:#e9dcc3;font-size:13px}
+.c3b__s div{display:flex;flex-direction:column;gap:2px}
+.c3b__s strong{font-size:16.5px;font-weight:600;color:#f3ede2}
+.c3b__s span{font-size:13px;line-height:1.3;color:#bfb4a2}
+.c3b__arr{font-style:normal;color:var(--sand);font-size:20px}
+@media all{.c3x__grid{grid-template-columns:1fr}.c3x__others{grid-template-columns:1fr;grid-template-rows:none;order:2}.c3m{order:1}.c3b{grid-template-columns:1fr}.c3b__arr{transform:rotate(90deg);text-align:center}}
+.c3n{display:flex;flex-direction:column;gap:14px;flex:1;min-height:0}
+.c3n__top{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.6fr);gap:22px;flex:1;min-height:0}
+.c3n__wheel{margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border:1px solid var(--hairline);border-radius:16px;background:var(--bg-paper);padding:10px 8px 12px;min-height:0}
+.c3n__wheel svg{width:100%;height:auto;max-height:100%;flex:1;min-height:0}
+.c3n__wheel figcaption{font-size:12.5px;color:var(--text-muted);text-align:center}
+.c3w__ring{fill:none;stroke:rgba(44,36,30,.1);stroke-width:1}
+.c3w__spoke{stroke:rgba(44,36,30,.14);stroke-width:1.2;stroke-dasharray:3 4}
+.c3w__spoke--loc{stroke:#2d7a62;stroke-width:2.2;stroke-dasharray:none}
+.c3w__spoke--met{stroke:#b79c72;stroke-width:2.2;stroke-dasharray:none}
+.c3w__core{fill:var(--chocolate)}
+.c3w__ct{font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;fill:#f0dfbf}
+.c3w__cs{font-size:9.5px;fill:#cdbfa6}
+.c3w__n--mute{fill:#f4f0e8;stroke:rgba(44,36,30,.18)}
+.c3w__n--met{fill:#efe4d0;stroke:#b79c72;stroke-width:1.5}
+.c3w__n--loc{fill:#2d7a62}
+.c3w__l{font-size:12.5px;font-weight:600;fill:var(--espresso)}
+.c3w__l--mute{font-weight:500;fill:#8b8176}
+.c3w__l--loc{fill:#24493c}
+.c3w__t{font-size:10.5px;font-weight:600}
+.c3w__t--loc{fill:#fff}.c3w__t--met{fill:#7a6343}
+.c3n__rows{display:flex;flex-direction:column;gap:12px;min-height:0}
+.c3r{flex:1;border:1px solid var(--hairline);border-radius:16px;background:var(--bg-paper);padding:14px 20px;display:flex;flex-direction:column;gap:10px;min-height:0}
+.c3r header{display:flex;align-items:center;gap:12px}
+.c3r__dot{flex:none;width:12px;height:12px;border-radius:50%;background:#b79c72}
+.c3r h3{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;font-weight:500;line-height:1.05;color:var(--espresso)}
+.c3r header p{margin:2px 0 0;font-size:13.5px;color:var(--text-muted)}
+.c3r header em{font-style:normal;font-weight:600;color:#8a7356}
+.c3r ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;flex:1;align-content:center}
+.c3r li{display:flex;flex-direction:column;gap:2px;padding-left:12px;border-left:2px solid #e3d6bf}
+.c3r li b{font-size:15.5px;font-weight:600;color:var(--espresso);line-height:1.25}
+.c3r li span{font-size:13px;line-height:1.3;color:var(--text-muted)}
+.c3r--loc{background:#eef3ef;border-color:#8fb3a0;box-shadow:0 0 0 1px #8fb3a0 inset}
+.c3r--loc .c3r__dot{background:#2d7a62}
+.c3r--loc h3{color:#24493c}
+.c3r--loc header em{color:#2d6b55}
+.c3r--loc li{border-left-color:#9cc2ae}
+@media all{.c3n__top{grid-template-columns:1fr}.c3r ul{grid-template-columns:1fr}.c3n__wheel svg{max-width:340px}}
 .c3{display:flex;flex-direction:column;gap:18px;flex:1;min-height:0}
 .c3__pair{display:grid;grid-template-columns:1fr 44px 1fr;align-items:stretch;flex:1;min-height:0}
 .c3__plus{align-self:center;text-align:center;font-family:"Cormorant Garamond",Georgia,serif;font-size:44px;line-height:1;color:var(--sand)}
@@ -1019,41 +1084,34 @@ body.m{background:#efe9df;overflow-x:hidden}
       
     </section>
     <!-- 03 -->
-    <section class="slide " data-title="Анализы + движение + контроль">
+    <section class="slide " data-title="Пять составляющих долголетия">
       <div class="head">
         <div>
           <div class="kicker sans rv" style="--d:0">03 · Концепция</div>
           <h2 class="title rv" style="--d:1">Longevity: от биомаркеров к функции движения</h2>
-          <p class="sub sans rv" style="--d:2">Longevity — продление периода здоровой жизни (healthspan). ВОЗ оценивает его по пяти составляющим: двигательной, метаболической, когнитивной, психологической и сенсорной. Биомаркеры оценивают метаболический резерв, биомеханика — двигательную функцию</p>
+          <p class="sub sans rv" style="--d:2">Longevity — продление периода здоровой жизни (healthspan). ВОЗ описывает его через пять составляющих внутреннего потенциала человека. Метаболическую клиники уже измеряют хорошо, двигательную — пока почти нет</p>
         </div>
         <span class="badge sans">03 / 30</span>
       </div>
       <div class="body sans body--fill">
-        <div class="c3">
-          <div class="c3__pair">
-            <section class="c3p rv" style="--d:2">
-              <div class="c3p__tag">Уже есть в клиниках</div>
-              <h3><span>Лабораторная диагностика</span>метаболический резерв</h3>
-              <ul><li><b>Анализы крови</b><span>биохимия крови, гормональный профиль, маркеры воспаления</span></li><li><b>Генетика и биологический возраст</b><span>полигенные риски, эпигенетические часы</span></li><li><b>Сон и восстановление</b><span>полисомнография, вариабельность ритма сердца (HRV)</span></li><li><b>Инфузионная и пептидная терапия</b><span>коррекция выявленных дефицитов</span></li></ul>
-              <div class="c3p__q">Отвечает на вопрос: <b>каков резерв организма?</b></div>
-            </section>
-            <div class="c3__plus rv" style="--d:3">+</div>
-            <section class="c3p c3p--ours rv" style="--d:3">
-              <div class="c3p__tag">Чего не хватает рынку</div>
-              <h3><span>Биомеханика</span>двигательная функция</h3>
-              <ul><li><b>Мышечная сила и мощность</b><span>конечности и корпус; слабость повышает риск падений</span></li><li><b>Постуральный контроль</b><span>статическое и динамическое равновесие, время реакции</span></li><li><b>Кардиореспираторная выносливость</b><span>VO₂max и анаэробный порог по данным CPET</span></li><li><b>Походка и опорная функция стопы</b><span>распределение нагрузки на стопы, колени и позвоночник</span></li></ul>
-              <div class="c3p__q">Отвечает на вопрос: <b>какова функциональная способность?</b></div>
+        <div class="c3x">
+          <div class="c3x__grid">
+            <div class="c3x__others"><article class="c3d rv" style="--d:3"><h4>Метаболическая</h4><i class="c3d__tag">уже есть в клиниках</i><p>энергия и обмен веществ: гормоны, воспаление, сон</p><div class="c3d__how"><span>Как оценивают</span>анализы крови, биологический возраст</div></article><article class="c3d rv" style="--d:4"><h4>Когнитивная</h4><p>память, внимание, скорость мышления</p><div class="c3d__how"><span>Как оценивают</span>нейропсихологические тесты</div></article><article class="c3d rv" style="--d:5"><h4>Психологическая</h4><p>настроение, стресс, мотивация</p><div class="c3d__how"><span>Как оценивают</span>опросники, консультации</div></article><article class="c3d rv" style="--d:6"><h4>Сенсорная</h4><p>зрение и слух</p><div class="c3d__how"><span>Как оценивают</span>офтальмология, аудиометрия</div></article></div>
+            <section class="c3m rv" style="--d:2">
+              <div class="c3m__tag">Фокус платформы</div>
+              <h3>Двигательная функция</h3>
+              <p class="c3m__lead">Способность двигаться: сила, равновесие, выносливость, походка. С возрастом снижается одной из первых и напрямую связана с риском падений, но системно её почти не измеряют</p>
+              <ul><li><b>Мышечная сила и мощность</b><span>конечности и корпус; слабость повышает риск падений</span></li><li><b>Постуральный контроль</b><span>равновесие и время реакции</span></li><li><b>Кардиореспираторная выносливость</b><span>VO₂max и анаэробный порог (CPET)</span></li><li><b>Походка и опора</b><span>нагрузка на стопы, колени и позвоночник</span></li></ul>
+              <div class="c3m__how"><span>Как оценивают</span>биомеханическая лаборатория: силовые платформы, сенсорный корт, CPET, анализ походки</div>
             </section>
           </div>
-          <div class="c3loop rv" style="--d:4">
-            <div class="c3loop__lbl">Как это<br>работает</div>
-            <div class="c3s"><b>1</b><div><strong>Замер</strong><span>паспорт здоровья за один визит</span></div></div>
-            <i class="c3loop__arr">→</i>
-            <div class="c3s"><b>2</b><div><strong>Программа</strong><span>тренировки, стельки, сенсорный корт</span></div></div>
-            <i class="c3loop__arr">→</i>
-            <div class="c3s"><b>3</b><div><strong>Повторный замер</strong><span>каждые 3–6 месяцев: работает ли</span></div></div>
-            <i class="c3loop__arr c3loop__arr--eq">=</i>
-            <div class="c3res"><strong>Healthspan</strong><span>годы здоровой жизни: их&nbsp;становится больше</span></div>
+          <div class="c3b rv" style="--d:7">
+            <div class="c3b__lbl">Дальше<br>в презентации</div>
+            <div class="c3b__s"><b>1</b><div><strong>Почему движение</strong><span>ранний маркер здоровья: факты и кривая мощности</span></div></div>
+            <i class="c3b__arr">→</i>
+            <div class="c3b__s"><b>2</b><div><strong>Как измерить и улучшить</strong><span>три направления платформы и лаборатория</span></div></div>
+            <i class="c3b__arr">→</i>
+            <div class="c3b__s"><b>3</b><div><strong>Рынок и модель</strong><span>конкуренты, цены, запуск в Дубае</span></div></div>
           </div>
         </div>
       </div>
