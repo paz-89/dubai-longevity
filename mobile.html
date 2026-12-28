@@ -335,6 +335,7 @@ input[type=range]{accent-color:var(--sage);width:100%}
 .cgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;flex:1;min-height:0}
 .ccard{background:var(--bg-paper);border:1px solid var(--hairline);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;transition:transform .3s var(--ease)}
 .ccard:hover{transform:translateY(-3px)}
+.cgrid--6{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .ccard--hl{background:var(--bg-linen);border-color:var(--accent-line)}
 .ccard__top{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
 .ccard h3{margin:2px 0 0;font-size:17px;line-height:1.2;color:var(--espresso)}
@@ -947,6 +948,7 @@ body.show-notes-ui .btn--notes{display:inline-block}
   body.is-fs.dock-peek .dock{transform:none}
   body.is-fs .slide{box-shadow:none;border-radius:0;border-color:transparent}
 }
+@media (min-width:999999px){.slide .cgrid--6 .ccard{position:relative;padding:12px 16px;gap:4px}.slide .cgrid--6 .ccard__lk{position:absolute;top:12px;right:16px;margin:0}.slide .cgrid--6 .ticks{gap:4px;line-height:1.35}}
 /* alt link */
 .btn--alt{display:none;text-decoration:none}
 @media all{
@@ -1992,8 +1994,8 @@ body.m{background:#efe9df;overflow-x:hidden}
       </div>
       <div class="body sans">
         <div class="lmap">
-          <div class="lcol  rv" style="--d:2"><div class="lcol__k">Группа 1</div><h3>Биомеханика и спортивная медицина</h3><ul><li><a class="lk" href="https://disc-me.com" target="_blank" rel="noopener">DISC ↗</a><span>VALD, анализ походки Dynexus, 3D-печатные стельки, longevity-программы</span></li><li><a class="lk" href="https://emirateshospitals.ae" target="_blank" rel="noopener">Emirates SportsMED ↗</a><span>Анализ движения: камеры, платформы, датчики, VO2 max</span></li><li><a class="lk" href="https://upandrunningdubai.com" target="_blank" rel="noopener">UPANDRUNNING ↗</a><span>Анализ походки, почти 400 отзывов на Doctify</span></li><li><a class="lk" href="https://www.valiantclinic.com" target="_blank" rel="noopener">Valiant Clinic ↗</a><span>Биомеханика и анализ походки, City Walk</span></li><li><a class="lk" href="https://www.doctify.com/en-ae/practice/the-brain-and-performance-centre" target="_blank" rel="noopener">The Brain & Performance Centre ↗</a><span>Компания DP World: барокамера и performance</span></li></ul></div>
-          <div class="lcol lcol--accent rv" style="--d:3"><div class="lcol__k">Группа 2</div><h3>Longevity-клиники</h3><ul><li><a class="lk" href="https://longevium.clinic" target="_blank" rel="noopener">Longevium ↗</a><span>3 клиники, 30 000+ пациентов, AI-лаборатория</span></li><li><a class="lk" href="https://www.theaeonclinic.com" target="_blank" rel="noopener">AEON Clinic ↗</a><span>Регенеративная медицина, Atlantis The Royal</span></li><li><a class="lk" href="https://www.khaleejtimes.com/lifestyle/health/dubai-gets-healthspan-clinic-through-omics-cedars-sinai-collaboration" target="_blank" rel="noopener">OMICS × Cedars-Sinai ↗</a><span>Healthspan-клиника, открыта в 2026 году</span></li><li><a class="lk" href="https://kingscollegehospitaldubai.com" target="_blank" rel="noopener">King’s College Hospital ↗</a><span>Longevity-программы и тест VO2 max</span></li><li><a class="lk" href="https://glucare.health" target="_blank" rel="noopener">GluCare ↗</a><span>Метаболическое здоровье и непрерывный мониторинг</span></li></ul></div>
+          <div class="lcol  rv" style="--d:2"><div class="lcol__k">Группа 1</div><h3>Биомеханика и спортивная медицина</h3><ul><li><a class="lk" href="https://disc-me.com" target="_blank" rel="noopener">DISC ↗</a><span>VALD, анализ походки Dynexus, 3D-печатные стельки, longevity-программы</span></li><li><a class="lk" href="https://emirateshospitals.ae" target="_blank" rel="noopener">Emirates SportsMED ↗</a><span>Анализ движения: камеры, платформы, датчики, VO2 max</span></li><li><a class="lk" href="https://lifespansportsmed.com" target="_blank" rel="noopener">Lifespan ↗</a><span>Анализ движения, VO2 max, longevity-программы, эстетика</span></li><li><a class="lk" href="https://upandrunningdubai.com" target="_blank" rel="noopener">UPANDRUNNING ↗</a><span>Анализ походки, почти 400 отзывов на Doctify</span></li><li><a class="lk" href="https://www.valiantclinic.com" target="_blank" rel="noopener">Valiant Clinic ↗</a><span>Биомеханика и анализ походки, City Walk</span></li><li><a class="lk" href="https://www.doctify.com/en-ae/practice/the-brain-and-performance-centre" target="_blank" rel="noopener">The Brain & Performance Centre ↗</a><span>Компания DP World: барокамера и performance</span></li></ul></div>
+          <div class="lcol lcol--accent rv" style="--d:3"><div class="lcol__k">Группа 2</div><h3>Longevity-клиники</h3><ul><li><a class="lk" href="https://longevium.clinic" target="_blank" rel="noopener">Longevium ↗</a><span>3 клиники, 30 000+ пациентов, AI-лаборатория</span></li><li><a class="lk" href="https://www.theaeonclinic.com" target="_blank" rel="noopener">AEON Clinic ↗</a><span>Регенеративная медицина, Atlantis The Royal</span></li><li><a class="lk" href="https://longevity-hub.cliniquelaprairie.com/dubai/" target="_blank" rel="noopener">Clinique La Prairie ↗</a><span>Longevity Hub: оценка движения, VO2 max, эстетика</span></li><li><a class="lk" href="https://www.khaleejtimes.com/lifestyle/health/dubai-gets-healthspan-clinic-through-omics-cedars-sinai-collaboration" target="_blank" rel="noopener">OMICS × Cedars-Sinai ↗</a><span>Healthspan-клиника, открыта в 2026 году</span></li><li><a class="lk" href="https://kingscollegehospitaldubai.com" target="_blank" rel="noopener">King’s College Hospital ↗</a><span>Longevity-программы и тест VO2 max</span></li><li><a class="lk" href="https://glucare.health" target="_blank" rel="noopener">GluCare ↗</a><span>Метаболическое здоровье и непрерывный мониторинг</span></li></ul></div>
           <div class="lcol lcol--dark rv" style="--d:4"><div class="lcol__k">Группа 3</div><h3>Фитнес и performance</h3><ul><li><a class="lk" href="https://vo2master.com/blog/case-study/dr-abirached-restore-fitness/" target="_blank" rel="noopener">Restore Fitness ↗</a><span>Тесты VO2 max на VO2 Master прямо в студии</span></li><li><a class="lk" href="https://www.sportsmanagement.co.uk/Sports-news/latest/Dave-Asprey-announces-deal-to-open-Upgrade-Labs-longevity-centre-in-UAE-during-Global-Wellness-Summit/361631" target="_blank" rel="noopener">Upgrade Labs ↗</a><span>Биохакинг-центр Дэйва Эспри, анонсирован в Дубае</span></li><li><b>Премиальные клубы</b><span>Персональные тренировки без медицинской диагностики</span></li></ul></div>
         </div>
         <div class="insight rv" style="--d:5"><span class="insight__k">Белое пятно</span>Ближе всех к связке DISC: спортивная медицина, стельки и longevity-программы. Но полной инструментальной лаборатории (захват движения, CPET, сенсорный корт) с регулярными повторными замерами внутри многопрофильного медцентра на рынке, по открытым данным, пока нет.</div>
@@ -2053,29 +2055,39 @@ body.m{background:#efe9df;overflow-x:hidden}
         <span class="badge sans">25 / 30</span>
       </div>
       <div class="body sans">
-        <div class="cgrid">
+        <div class="cgrid cgrid--6">
           <article class="ccard ccard--hl rv" style="--d:2">
             <div class="ccard__top"><span class="clinic__tag">Спортивная медицина</span><span class="risk risk--o">Общее: анализ движения, VO2 max</span></div>
             <h3>Emirates SportsMED</h3><div class="clinic__place">Emirates Hospitals Group, Дубай</div>
             <ul class="ticks"><li>Независимая спортивная клиника для профессионалов и активных людей</li><li>Анализ движения: высокоточные камеры, силовые платформы, датчики</li><li>Своя Sports Lab с тестом VO2 max и анализом метаболизма</li></ul><a class="ccard__lk" href="https://emirateshospitals.ae" target="_blank" rel="noopener">Сайт ↗</a>
           </article>
           <article class="ccard  rv" style="--d:3">
+            <div class="ccard__top"><span class="clinic__tag">Спортивная медицина · longevity</span><span class="risk risk--o">Общее: анализ движения, VO2 max</span></div>
+            <h3>Lifespan</h3><div class="clinic__place">Jumeirah Golf Estates, Дубай</div>
+            <ul class="ticks"><li>Анализ движения на высокоскоростных камерах, походка, VO2 max, ЭМГ</li><li>Программы долголетия на 3, 6 и 12 месяцев с итоговой оценкой</li><li>Эстетическая медицина; партнёр клуба Dubai Basketball</li></ul><a class="ccard__lk" href="https://lifespansportsmed.com" target="_blank" rel="noopener">Сайт ↗</a>
+          </article>
+          <article class="ccard  rv" style="--d:4">
+            <div class="ccard__top"><span class="clinic__tag">Longevity · швейцарский бренд</span><span class="risk risk--o">Общее: оценка движения, VO2 max</span></div>
+            <h3>Clinique La Prairie Longevity Hub</h3><div class="clinic__place">One&amp;Only One Za’abeel, Дубай</div>
+            <ul class="ticks"><li>Оценка движения: 3D-скан тела, VO2 max, тесты силы и выносливости</li><li>Тест реакции, координации и баланса Senaptec</li><li>Около 3 800 м², открыт в марте 2024 года, есть эстетика</li></ul><a class="ccard__lk" href="https://longevity-hub.cliniquelaprairie.com/dubai/" target="_blank" rel="noopener">Сайт ↗</a>
+          </article>
+          <article class="ccard  rv" style="--d:5">
             <div class="ccard__top"><span class="clinic__tag">Биомеханика · бег</span><span class="risk risk--o">Общее: анализ походки</span></div>
             <h3>UPANDRUNNING</h3><div class="clinic__place">Al Wasl Road, Дубай</div>
             <ul class="ticks"><li>Анализ биомеханики и походки</li><li>Рейтинг 4,86 на Doctify, почти 400 отзывов</li><li>Сильная аудитория бегунов</li></ul><a class="ccard__lk" href="https://upandrunningdubai.com" target="_blank" rel="noopener">Сайт ↗</a>
           </article>
-          <article class="ccard  rv" style="--d:4">
+          <article class="ccard  rv" style="--d:6">
             <div class="ccard__top"><span class="clinic__tag">Многопрофильная клиника</span><span class="risk risk--o">Общее: анализ походки</span></div>
             <h3>Valiant Clinic</h3><div class="clinic__place">City Walk, Дубай</div>
             <ul class="ticks"><li>Услуга Biomechanics &amp; Gait Analysis</li><li>Рейтинг 4,96 на Doctify</li><li>Премиальный многопрофильный госпиталь</li></ul><a class="ccard__lk" href="https://www.valiantclinic.com" target="_blank" rel="noopener">Сайт ↗</a>
           </article>
-          <article class="ccard  rv" style="--d:5">
+          <article class="ccard  rv" style="--d:7">
             <div class="ccard__top"><span class="clinic__tag">Performance · компания DP World</span><span class="risk risk--o">Смежное: performance-программы</span></div>
             <h3>The Brain &amp; Performance Centre</h3><div class="clinic__place">Дубай, несколько точек</div>
             <ul class="ticks"><li>Барокамера (HBOT) и программы для мозга и тела</li><li>В каталоге Doctify есть анализ походки</li><li>Рейтинг 5,0 на Doctify</li></ul><a class="ccard__lk" href="https://www.doctify.com/en-ae/practice/the-brain-and-performance-centre" target="_blank" rel="noopener">Сайт ↗</a>
           </article>
         </div>
-        <div class="insight rv" style="--d:6"><span class="insight__k">Что это значит</span>Спрос на объективную диагностику движения в Дубае уже есть и растёт. Преимущество проекта — не отдельный тест, а контур: замер → программа → стельки → повторная калибровка внутри медцентра.</div>
+        <div class="insight rv" style="--d:8"><span class="insight__k">Что это значит</span>Спрос на объективную диагностику движения в Дубае уже есть и растёт. Преимущество проекта — не отдельный тест, а контур: замер → программа → стельки → повторная калибровка внутри медцентра.</div>
       </div>
       <div class="foot sans"><span>Источники: сайты клиник, Doctify (рейтинги на момент проверки)</span><span>Плашка показывает, какие услуги совпадают с предлагаемым проектом</span></div>
       
