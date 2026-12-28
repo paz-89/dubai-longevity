@@ -793,22 +793,23 @@ a[href^="tel"],a[x-apple-data-detectors]{color:inherit !important;text-decoratio
 .ait__col--out{background:var(--bg-linen);border-color:var(--accent-line)}
 .ait .kicker{margin:0}
 .ait__col:not(:last-child)::after{content:"→";position:absolute;right:-24px;top:50%;transform:translateY(-50%);font-size:20px;line-height:1;color:var(--sage)}
-.ait__twin{background:var(--chocolate);border-color:var(--chocolate);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:16px;padding:12px 18px}
+.ait__twin{background:var(--chocolate);border-color:var(--chocolate);display:grid;grid-template-columns:minmax(0,1.72fr) minmax(0,1fr);align-items:center;gap:12px;padding:12px 16px}
 .ait__twin .kicker{color:var(--sand)}
 .ait__twin h3{margin:4px 0 6px;font-family:"Cormorant Garamond",Georgia,serif;font-size:27px;line-height:1.08;font-weight:500;color:#f6f1e7}
 .ait__twin p{margin:0;font-size:13px;line-height:1.45;color:#d6cec0}
 .ait__twin ul{flex:none;margin-top:10px;gap:5px}
 .ait__twin li{border-color:rgba(183,156,114,.55);font-size:13px;line-height:1.35;color:#f3ede2}
-.ait__stage{position:relative;align-self:stretch;min-height:0}
-.ait__stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.ait__cap{position:absolute;left:0;right:0;top:0;display:grid;grid-template-columns:1fr 1fr;justify-items:center;font-size:12px;font-weight:600;color:#a8c5b4}
-.ait__cap span:first-child{color:#e9dcc3}
+.ait__twin{background:#28231c;border-color:#28231c}
+.ait__stage{position:absolute;inset:0;border-radius:13px;overflow:hidden}
+.ait__stage video{width:100%;height:100%;display:block;object-fit:cover;object-position:0 50%}
+.ait__stage::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 58%,rgba(40,35,28,.86) 70%,rgba(40,35,28,.92))}
+.ait__txt{position:relative;grid-column:2}
 .ait__ev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .ait__ev>div{background:var(--bg-paper);border:1px solid var(--hairline);border-radius:12px;padding:11px 16px;display:flex;flex-direction:column;gap:3px}
 .ait__ev strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:25px;line-height:1.05;font-weight:500;color:var(--sage)}
 .ait__ev span{font-size:13px;line-height:1.4;color:var(--text-ink)}
 .ait__ev a{font-size:12px;font-weight:600;color:var(--sage);text-decoration:none;border-bottom:1px solid var(--accent-line);align-self:flex-start}
-@media all{.ait{grid-template-columns:1fr;gap:34px}.ait__ev{grid-template-columns:1fr}.ait__col:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-27px;transform:translateX(-50%)}.ait__twin{grid-template-columns:1fr}.ait__stage{height:300px}}
+@media all{.ait{grid-template-columns:1fr;gap:34px}.ait__ev{grid-template-columns:1fr}.ait__col:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-27px;transform:translateX(-50%)}.ait__twin{grid-template-columns:1fr;padding:0 0 18px}.ait__stage{position:relative;inset:auto;height:auto;aspect-ratio:1.08}.ait__stage video{object-position:9% 50%}.ait__stage::after{display:none}.ait__txt{grid-column:1;padding:0 18px}}
 /* launch */
 .phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;flex:1}
 .phase{background:var(--bg-paper);border:1px solid var(--hairline);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:8px;position:relative}
@@ -1898,7 +1899,7 @@ body.m{background:#efe9df;overflow-x:hidden}
       <div class="body sans">
         <div class="ait">
           <div class="ait__col rv" style="--d:2"><div class="kicker">Диагностика</div><ul><li><b>Движение и походка</b><span>камеры, силовые платформы</span></li><li><b>Опора и баланс</b><span>карта давления, стабилометрия</span></li><li><b>Выносливость</b><span>CPET, пульсовые зоны</span></li><li><b>Общее здоровье</b><span>анализы, снимки, носимые устройства</span></li></ul></div>
-          <div class="ait__col ait__twin rv" style="--d:3"><div class="ait__stage"><canvas id="twinCanvas" role="img" aria-label="Женщина в фазе шага и её цифровой двойник: сканирование тела и передача данных от сустава к суставу"></canvas><div class="ait__cap" aria-hidden="true"><span>человек</span><span>двойник</span></div></div><div><div class="kicker">ИИ</div><h3>Цифровой двойник</h3><p>Виртуальная модель человека, которая обновляется с каждым замером</p><ul><li>сводит данные вместе</li><li>сравнивает с прошлыми замерами</li><li>ищет скрытые связи</li></ul></div></div>
+          <div class="ait__col ait__twin rv" style="--d:3"><div class="ait__stage"><video id="twinVideo" src="twin.mp4" poster="twin_poster.jpg" muted loop playsinline preload="auto" aria-label="Женщина идёт, её сканируют, и цифровой двойник со скелетом повторяет каждый шаг"></video></div><div class="ait__txt"><div class="kicker">ИИ</div><h3>Цифровой двойник</h3><p>Виртуальная модель человека, которая обновляется с каждым замером</p><ul><li>сводит данные вместе</li><li>сравнивает с прошлыми замерами</li><li>ищет скрытые связи</li></ul></div></div>
           <div class="ait__col ait__col--out rv" style="--d:4"><div class="kicker">Longevity</div><ul><li><b>Ранний сигнал</b><span>отклонение можно заметить до жалоб</span></li><li><b>Личная программа</b><span>нагрузка, восстановление, стельки по данным человека</span></li><li><b>Прогноз</b><span>как решения могут повлиять на риски; это направление ещё исследуют</span></li></ul></div>
         </div>
         <div class="ait__ev">
@@ -2402,54 +2403,11 @@ body.m{background:#efe9df;overflow-x:hidden}
     update(45);
   }
 
-  // slide 19: the woman and her digital twin (two transparent layers + canvas effects)
+  // slide 19: the video plays only while the slide is on screen
   (() => {
-    const cv = $('twinCanvas'); if (!cv || !cv.getContext) return;
-    const c = cv.getContext('2d'), still = matchMedia('(prefers-reduced-motion: reduce)').matches, TAU = Math.PI * 2;
-    const IW = 511, IH = 1000, hum = new Image(), net = new Image();
-    // joints in image pixels: near arm, far arm, near leg, far leg
-    const J = [[193, 244], [140, 392], [115, 528], [299, 397], [370, 490], [224, 517], [317, 717], [376, 914], [156, 715], [66, 886]];
-    const FEET = [[425, 966], [84, 956]];
-    let W = 0, H = 0;
-    const size = () => { const r = cv.getBoundingClientRect(); if (!r.width) return false; const k = Math.min(3, (devicePixelRatio || 1) * r.width / cv.clientWidth); W = cv.clientWidth; H = cv.clientHeight; const w = Math.round(W * k), h = Math.round(H * k); if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; } c.setTransform(k, 0, 0, k, 0, 0); c.imageSmoothingQuality = 'high'; return true; };
-    const glow = (x, y, r, col, a) => { const g = c.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, `rgba(${col},${a})`); g.addColorStop(1, `rgba(${col},0)`); c.fillStyle = g; c.fillRect(x - r, y - r, r * 2, r * 2); };
-    const ease = u => u * u * (3 - 2 * u), MINT = '127,226,180', GOLD = '236,205,150';
-    const draw = t => {
-      if (!size()) return;
-      c.clearRect(0, 0, W, H);
-      const top = 24, s = Math.min((H - top - 14) / IH, W / (IW * 2.12)), w = IW * s, h = IH * s, y0 = top + (H - top - 14 - h) / 2, gap = Math.min(W - w * 2, w * .3), xa = (W - w * 2 - gap) / 2, xb = xa + w + gap;
-      const cyc = t % 7 / 7, down = cyc < .5, u = ease(down ? cyc * 2 : 2 - cyc * 2), sy = y0 + h * (.01 + .97 * u);
-      // floor rings and foot pressure
-      [[xa, GOLD], [xb, MINT]].forEach(([x, col], n) => {
-        c.save(); c.translate(x + w * .5, y0 + h * .965); c.scale(1, .13);
-        for (let i = 0; i < 3; i++) { const q = (t * .22 + i / 3 + n * .1) % 1; c.beginPath(); c.arc(0, 0, w * (.2 + q * .4), 0, TAU); c.strokeStyle = `rgba(${col},${.34 * Math.sin(Math.PI * q)})`; c.lineWidth = 1.2; c.stroke(); }
-        c.restore();
-        FEET.forEach(([fx, fy], i) => { const p = .5 + .5 * Math.sin(t * 1.8 + i * Math.PI); c.save(); c.translate(x + fx * s, y0 + fy * s); c.scale(1, .32); c.globalCompositeOperation = 'lighter'; glow(0, 0, w * .24, n ? MINT : '232,150,70', .16 + p * .34); c.restore(); });
-      });
-      c.drawImage(hum, xa, y0, w, h);
-      // twin: calm mesh, bright trail behind the scan line
-      c.globalAlpha = .5; c.drawImage(net, xb, y0, w, h); c.globalAlpha = 1;
-      const band = (x, len, al) => { const n = 14; for (let i = 0; i < n; i++) { const a = al * Math.pow(1 - i / n, 1.6), y = down ? sy - len * (i + 1) / n : sy + len * i / n, y1 = Math.max(y0, y), y2 = Math.min(y0 + h, y + len / n); if (y2 <= y1) continue; c.globalAlpha = a; c.drawImage(net, 0, (y1 - y0) / s, IW, (y2 - y1) / s, x, y1, w, y2 - y1); } c.globalAlpha = 1; };
-      band(xa, h * .3, .95); c.save(); c.globalCompositeOperation = 'lighter'; band(xb, h * .34, .85); c.restore();
-      // scan line across both figures
-      const g = c.createLinearGradient(xa - 8, 0, xb + w + 8, 0); g.addColorStop(0, `rgba(${GOLD},0)`); g.addColorStop(.12, `rgba(${GOLD},.85)`); g.addColorStop(.42, `rgba(${GOLD},.5)`); g.addColorStop(.58, `rgba(${MINT},.5)`); g.addColorStop(.88, `rgba(${MINT},.9)`); g.addColorStop(1, `rgba(${MINT},0)`);
-      c.fillStyle = g; c.fillRect(xa - 8, sy - .7, xb + w - xa + 16, 1.4); c.globalAlpha = .13; c.fillRect(xa - 8, sy - 6, xb + w - xa + 16, 12); c.globalAlpha = 1;
-      // joints light up when scanned, data flows to the same joint of the twin
-      c.save(); c.globalCompositeOperation = 'lighter';
-      J.forEach(([jx, jy], i) => {
-        const ax = xa + jx * s, bx = xb + jx * s, y = y0 + jy * s, hit = Math.exp(-Math.pow((sy - y) / (h * .07), 2)), beat = .5 + .5 * Math.sin(t * 2.2 - i * .7);
-        glow(bx, y, 5 + hit * 9, MINT, .35 + beat * .25 + hit * .4); glow(ax, y, 4 + hit * 8, GOLD, .12 + hit * .8);
-        const lift = h * (.035 + (i % 3) * .018);
-        for (let k = 0; k < 2; k++) { const q = (t * .26 + i * .173 + k * .5) % 1; for (let m = 0; m < 5; m++) { const v = q - m * .014; if (v < 0) continue; const e = ease(v), px = ax + (bx - ax) * e, py = y - Math.sin(Math.PI * e) * lift; glow(px, py, 3.6 - m * .5, e < .5 ? GOLD : MINT, Math.sin(Math.PI * v) * (.85 - m * .16)); } }
-      });
-      c.restore();
-    };
-    let raf = 0, on = false, ready = 0; const t0 = performance.now();
-    const loop = now => { raf = 0; if (!on || document.hidden) return; draw((now - t0) / 1000); raf = requestAnimationFrame(loop); };
-    const kick = () => { if (ready < 2 || !on) return; if (still) return draw(1.6); if (!raf) raf = requestAnimationFrame(loop); };
-    [[hum, 'twin_human.webp'], [net, 'twin_mesh.webp']].forEach(([im, src]) => { im.onload = () => { ready++; kick(); }; im.src = src; });
-    new IntersectionObserver(es => { on = es[es.length - 1].isIntersecting; kick(); }, { threshold: .05 }).observe(cv);
-    document.addEventListener('visibilitychange', kick); addEventListener('resize', () => { if (still) kick(); });
+    const v = $('twinVideo'); if (!v) return;
+    const still = matchMedia('(prefers-reduced-motion: reduce)');
+    new IntersectionObserver(es => { if (es[es.length - 1].isIntersecting && !still.matches) { const p = v.play(); if (p) p.catch(() => {}); } else v.pause(); }, { threshold: .05 }).observe(v);
   })();
 
   // vendors video
