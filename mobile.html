@@ -789,18 +789,26 @@ a[href^="tel"],a[x-apple-data-detectors]{color:inherit !important;text-decoratio
 .lanes{flex:1;display:flex;flex-direction:column;gap:12px;position:relative;min-height:0}
 .lanes__h{display:grid;grid-template-columns:250px minmax(0,1.55fr) minmax(0,1fr);gap:26px;padding:0 22px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#76603f}
 .lane{flex:1;display:grid;grid-template-columns:250px minmax(0,1.55fr) minmax(0,1fr);gap:26px;align-items:center;background:var(--bg-paper);border:1px solid var(--hairline);border-radius:14px;padding:16px 22px}
-.lane h3{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;line-height:1.1;font-weight:500;color:var(--espresso)}
+.lane h3{margin:0;text-wrap:balance;font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;line-height:1.1;font-weight:500;color:var(--espresso)}
 .lane__k{display:none;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#76603f;margin-bottom:8px}
 .lane__a{position:relative;background:var(--sage);border-radius:12px;padding:16px 20px}
 .lane__a::after{content:"→";position:absolute;right:-21px;top:50%;transform:translateY(-50%);font-size:18px;line-height:1;color:var(--sage)}
 .lane__a ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.lane__a li{margin:0;color:#fbf9f5;font-size:14.5px;line-height:1.35;font-weight:600}
+.lane__a li{margin:0;display:flex;align-items:center;color:#fbf9f5;font-size:14.5px;line-height:1.35;font-weight:600}
 .lane__a li+li{border-left:1px solid rgba(251,249,245,.3);padding-left:14px}
 .lane__b{border:1px dashed var(--sage);border-radius:12px;padding:16px 20px}
 .lane__b p{margin:0;font-size:14.5px;line-height:1.35;color:var(--espresso)}
 .lane--out{background:transparent;border-style:dashed}
 .lane--out .lane__a{background:#dfe8e1}.lane--out .lane__a li{color:#2c4236}.lane--out .lane__a li+li{border-left-color:rgba(74,99,85,.3)}
-@media (min-width:999999px){.lane{padding:9px 22px}.lane__a,.lane__b{padding:12px 20px}.lanes{gap:10px}}
+@media (min-width:999999px){.slide .lanes{display:grid;grid-template-rows:auto repeat(4,minmax(0,1fr));gap:12px}
+.slide .lanes__h,.slide .lane{grid-template-columns:262px minmax(0,1.7fr) minmax(0,1fr);gap:28px}
+.slide .lanes__h span{padding-left:20px}
+.slide .lane{padding:12px 22px;align-items:stretch}
+.slide .lane h3{font-size:23px;white-space:nowrap;align-self:center}
+.slide .lane__a,.slide .lane__b{display:flex;align-items:center;padding:10px 20px}
+.slide .lane__a ul{flex:1;align-self:stretch;gap:16px}
+.slide .lane__a li,.slide .lane__b p{font-size:15px;line-height:1.35;font-weight:500}
+.slide .lane__a li+li{padding-left:16px}}
 @media all{.lane--out .lane__a .lane__k{color:#3d5647!important}.lanes__h{display:none}.lane{grid-template-columns:1fr;gap:12px;padding:18px}.lane__k{display:block}.lane__a .lane__k{color:#dbe7df}.lane__a::after{content:none}.lane__a ul{grid-template-columns:1fr;gap:6px}.lane__a li+li{border-left:0;padding-left:0}}
 .reg{background:var(--bg-linen);border:1px solid var(--hairline);border-radius:12px;padding:14px 18px}
 .reg p{margin:0;font-size:13.5px;line-height:1.55;color:var(--text-muted)}
@@ -1773,7 +1781,7 @@ body.m{background:#efe9df;overflow-x:hidden}
             <div class="spi-case"><b>Футбол</b><p>Испанская компания Podoactiva занимается подиатрией и биомеханикой футбольного клуба «Реал Мадрид», самого титулованного клуба Лиги чемпионов, и делает индивидуальные стельки по 3D-скану. Тот же Тамир Кфир делал стельки для полузащитника сборной Израиля Йосси Бенаюна, игравшего в Англии за «Вест Хэм», «Ливерпуль», «Челси» и&nbsp;«Арсенал»</p></div></div>
           </div>
         </div>
-        <div class="insight rv" style="--d:8"><span class="insight__k">Для проекта</span>Спортивные стельки логично дополняют работу с падел-клубом и гольф-аудиторией: игроку сканируют стопу и измеряют давление в движении, делают стельку под его вид спорта, а через несколько месяцев проверяют результат в игровой обуви.</div>
+        <div class="insight rv" style="--d:8"><span class="insight__k">Для проекта</span>Спортивные стельки логично дополняют работу с падел-клубами и гольф-клубами: игроку сканируют стопу и измеряют давление в движении, делают стельку под его вид спорта, а через несколько месяцев проверяют результат в игровой обуви.</div>
       </div>
       <div class="foot sans"><span>Источники: Br J Sports Med (2017), Tennis Majors, M. Hodgkinson (2025), Ynet, kinesio.by, Podoactiva</span><span>Профилактика травм в спорте</span></div>
 
@@ -1869,7 +1877,7 @@ body.m{background:#efe9df;overflow-x:hidden}
           </div>
         </div>
       </div>
-      <div class="foot sans"><span>Источники: WAM (05.2025), FIP (03.2024)</span><span>Тот же подход — для беговых клубов, гольфа и фитнес-сетей</span></div>
+      <div class="foot sans"><span>Источники: WAM (05.2025), FIP (03.2024)</span><span>Тот же подход — для футбольных академий, гольф-клубов, беговых клубов и фитнес-сетей</span></div>
 
       
     </section>
@@ -2176,10 +2184,9 @@ body.m{background:#efe9df;overflow-x:hidden}
         <span class="badge sans">29 / 30</span>
       </div>
       <div class="body sans">
-        <div class="lanes"><div class="lanes__h" aria-hidden="true"><i></i><span>Старт</span><span>Развитие</span></div><article class="lane rv" style="--d:2"><h3>Диагностика движения</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>Силовые платформы</li><li>Карта давления стопы</li><li>Спироэргометрия (CPET)</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Захват движения и топография спины</p></div></article><article class="lane rv" style="--d:3"><h3>Индивидуальные стельки</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>3D-скан стопы</li><li>Назначение врача</li><li>Изготовление у партнёра</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Собственное производство</p></div></article><article class="lane rv" style="--d:4"><h3>Программы долголетия</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>Движение</li><li>Питание</li><li>Наблюдение врача</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Повторные замеры каждые 3–6 месяцев</p></div></article><article class="lane lane--out rv" style="--d:5"><h3>Спортивные клубы</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>Сенсорный корт</li><li>Скрининг за&nbsp;20&nbsp;минут</li><li>Пилот с&nbsp;1–2 клубами</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Футбольные академии, падел, гольф, бег, фитнес-сети</p></div></article></div>
-        <div class="reg reg--line rv" style="--d:6"><div class="kicker">Лицензии</div><p>Медицинские услуги — по лицензии DHA, longevity-услуги — с авторизацией DLA.</p></div>
+        <div class="lanes"><div class="lanes__h" aria-hidden="true"><i></i><span>Старт</span><span>Развитие</span></div><article class="lane rv" style="--d:2"><h3>Диагностика движения</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>Силовые платформы</li><li>Карта давления стопы</li><li>Спироэргометрия (CPET)</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Захват движения и топография спины</p></div></article><article class="lane rv" style="--d:3"><h3>Индивидуальные стельки</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>3D-скан стопы</li><li>Назначение врача</li><li>Изготовление у партнёра</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Собственное производство</p></div></article><article class="lane rv" style="--d:4"><h3>Программы долголетия</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>Движение</li><li>Питание</li><li>Наблюдение врача</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Повторные замеры каждые&nbsp;3–6&nbsp;месяцев</p></div></article><article class="lane lane--out rv" style="--d:5"><h3>Спортивные клубы</h3><div class="lane__a"><span class="lane__k">Старт</span><ul><li>Сенсорный корт</li><li>Скрининг за&nbsp;20&nbsp;минут</li><li>Пилот с&nbsp;1–2 клубами</li></ul></div><div class="lane__b"><span class="lane__k">Развитие</span><p>Футбольные академии, падел‑клубы, гольф‑клубы, беговые клубы, фитнес‑сети</p></div></article></div>
       </div>
-      <div class="foot sans"><span>Финансовая модель — отдельным документом</span><span></span></div>
+      <div class="foot sans"><span>Финансовая модель — отдельным документом</span><span>Для запуска нужны лицензия DHA на медицинские услуги и авторизация DLA на longevity-услуги</span></div>
 
       
     </section>
