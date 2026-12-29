@@ -135,7 +135,7 @@ button{font-family:inherit}
 .now-hero::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;border:1px solid rgba(183,156,114,.35);box-shadow:0 0 0 30px rgba(183,156,114,.06),0 0 0 60px rgba(183,156,114,.04)}
 .now-date{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(44px,4.6vw,68px);line-height:1;color:#e9dcc3}
 .now-law{font-size:16px;line-height:1.4}
-.now-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.now-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(min-width:861px){.now-stats{grid-auto-rows:1fr}}
 .stat{background:var(--bg-paper);border:1px solid var(--hairline);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;justify-content:center;gap:6px}
 .stat__num{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(32px,3.2vw,48px);line-height:1;color:var(--sage);font-variant-numeric:tabular-nums}
 .stat__txt{font-size:13px;line-height:1.45;color:var(--text-muted)}
@@ -1060,11 +1060,10 @@ body.show-notes-ui .btn--notes{display:inline-block}
             <div class="stat rv" style="--d:4"><div class="stat__num">&gt;<span data-count="35">0</span> млрд</div><div class="stat__txt">дирхамов экономической активности за 10 лет</div></div>
             <div class="stat rv" style="--d:5"><div class="stat__num">$<span data-count="40.8" data-dec="1">0</span> млрд</div><div class="stat__txt">wellness-экономика ОАЭ в 2024 году</div></div>
             <div class="stat rv" style="--d:6"><div class="stat__num">$<span data-count="75">0</span> млн</div><div class="stat__txt">вложил госфонд Mubadala в <a class="stat__lk" href="https://www.whoop.com/us/en/press-center/mubadala-partners-with-whoop-to-strengthen-preventative-health-and-research-capabilities-in-the-uae/" target="_blank" rel="noopener">WHOOP&nbsp;↗</a>, разработчика датчиков физической формы (05.2026). Компания откроет офис и&nbsp;начнёт исследования в&nbsp;ОАЭ</div></div>
-            <div class="stat stat--wide rv" style="--d:7"><div class="stat__num"><span data-count="25">0</span>%</div><div class="stat__txt"><b style="display:block;color:var(--espresso);margin-bottom:3px">Крупный частный капитал уже вкладывает в&nbsp;longevity</b>Это доля семейных офисов: компаний, которые управляют деньгами богатых семей. Ещё&nbsp;13% планируют вложить за&nbsp;год. Опрошено 307&nbsp;офисов, среднее состояние семьи&nbsp;— $2,7&nbsp;млрд (<a class="stat__lk" href="https://www.ubs.com/content/dam/assets/wm/static/gfo/global-family-office-report-en-2026.pdf" target="_blank" rel="noopener">отчёт&nbsp;UBS&nbsp;↗</a>)</div></div>
           </div>
         </div>
       </div>
-      <div class="foot sans"><span>Источники: Dubai Media Office, Al Tamimi, Khaleej Times (11.2026), WAM, WHOOP (05.2026), UBS (05.2026)</span><span>Рынок получает правила — выигрывает тот, кто придёт с измеримым продуктом</span></div>
+      <div class="foot sans"><span>Источники: Dubai Media Office, Al Tamimi, Khaleej Times (11.2026), WAM, WHOOP (05.2026)</span><span>Рынок получает правила — выигрывает тот, кто придёт с измеримым продуктом</span></div>
 
       
     </section>
